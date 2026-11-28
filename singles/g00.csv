@@ -1,5 +1,5 @@
 # nms-derelict-atlas singles format 1: galaxy 0
-# generator singles-action 1 (w29g scan wasm, tables 179082 bytes, map 83742 bytes, tables fingerprint b93f4648ae1ce158); NMS.exe 7.10-b26295378 SHA-256 D393C6782D29E1915854C0D5CF42505C8093740C05DC53705DBED7E0D1D4AC37; 1970-01-01T00:00:00Z
+# generator singles-action 1 (w29g scan wasm, tables 179082 bytes, map 83742 bytes, tables fingerprint b93f4648ae1ce158); NMS.exe 7.10-b26295378 SHA-256 D393C6782D29E1915854C0D5CF42505C8093740C05DC53705DBED7E0D1D4AC37; 2026-11-28T01:09:27Z
 # inputs c00eb4b1874fb5fe553aff0c39279f6dbcb2cb04fdd08510fe347a98502bacf7
 glyphs,preset,rooms,crates,footlockers,floors,stairs,hangars,briefcases,tall_lockers,reward_name,reward_class,reward_ambiguous,reward_alt,frigate_modules,frigate_modules_ambiguous,frigate_module_rooms,frigate_module_ids,frigate_module_alt_ids,room_detail,check
 000100000008,CARGO_BUGS,11,25,10,3,3,0,34,18,Salvaged Fleet Exploration Unit,C,0,,0,0,,,,R_S_CARG:6/3|B_BUG_BARR:0/0|R_BUG_CARG:7/0|R_S_BUG_BARR:0/1|B_BUG_BARR:0/0|R_BUG_CARG:5/0|B_BUG_CARG:1/0|R_BUG_CARG:4/0|B_BUG_CARG:0/0|R_BUG_BARR:1/2|R_END:1/4,147179f093865767
@@ -1071,6 +1071,7 @@ glyphs,preset,rooms,crates,footlockers,floors,stairs,hangars,briefcases,tall_loc
 00D705602CAC,CARGO_TURRETS,9,16,15,3,2,4,16,28,Salvaged Fleet Combat Unit,B,0,,0,0,,,,,ffef22261be3c86e
 00D70560CCAC,CARGO_TURRETS,9,30,14,2,1,2,26,17,Salvaged Fleet Exploration Unit,C,0,,0,0,,,,R_S_CARG:3/2|R_S_CARG:7/1|R_CARG:14/5|B_BARR:0/0|R_S_BARR:1/1|R_HANG:2/0|R_BARR:1/5|B_CARG:0/0|R_END:2/0,6d19fbf25ae0af52
 00D70B605CA9,MEDI_TURRETS,9,16,17,2,3,6,22,25,Salvaged Fleet Fuel Unit,B,1,Salvaged Hyperdrive Upgrade B|Salvaged Fleet Combat Unit B|Salvaged Fleet Exploration Unit B,0,0,,,,,9d46098f53323926
+00D800609CB2,MEDI_SLIME,8,0,0,3,2,0,20,20,Salvaged Fleet Fuel Unit,B,0,,0,0,,,,R_S_SLI_MEDI:0/0|R_SLI_MEDI:0/0|R_S_SLI_MEDI:0/0|R_SLI_BARR:0/0|R_S_SLI_MEDI:0/0|R_S_SLI_BARR:0/0|B_SLI_MEDI:0/0|R_END:0/0,0e11a7e48071cf16
 00D805602CAC,MEDI_TURRETS,10,10,7,4,3,2,14,57,Salvaged Fleet Mining Unit,S,0,,0,1,,,12,,a9cf4e3a30413c99
 00D809603CA8,MEDI_TURRETS,9,15,9,2,2,2,12,18,Salvaged Fleet Beacon,B,1,Salvaged Fleet Mining Unit B,0,0,,,,,952841204b922ca9
 00D80960CCA6,MEDI_TURRETS,11,20,9,2,1,4,23,37,Salvaged Fleet Fuel Unit,C,0,,2,0,2.6,1.10,,,6fccdf57efc90163
@@ -1527,6 +1528,7 @@ glyphs,preset,rooms,crates,footlockers,floors,stairs,hangars,briefcases,tall_loc
 014702603CA9,CARGO_TURRETS,8,34,10,2,1,4,18,27,Salvaged Hyperdrive Upgrade,C,0,,2,0,1.5,2.33,,,7e0c0aa5f1ccd1e0
 014704609CA5,MEDI_TURRETS,10,13,9,2,3,4,25,78,Salvaged Fleet Trade Unit,C,0,,0,0,,,,,15993708c45d282a
 014708602CA9,CARGO_TURRETS,9,31,12,3,2,4,24,31,Salvaged Fleet Mining Unit,B,0,,1,0,1,39,,,2d3df77ab0dae719
+01470D603CA4,CARGO_TURRETS,12,42,31,2,1,2,27,46,A-Class Reactor,A,0,,1,0,11,63,,R_HANG:0/0|R_S_BARR:2/2|B_BARR:1/0|R_BARR:3/13|B_CARG:1/0|R_CARG:15/3|B_BARR:0/0|R_CARG:11/5|B_BARR:0/0|R_S_CARG:5/3|B_BARR:1/0|R_END:3/5,2d2c61840c4884a1
 014803603CAE,MEDI_TURRETS,10,22,9,3,2,6,15,9,Salvaged Hyperdrive Upgrade,B,0,,0,0,,,,,38aee64393d0f6cc
 014805602CAC,MEDI_TURRETS,11,11,11,4,5,2,22,36,Salvaged Fleet Beacon,C,0,,0,0,,,,,4720aa7d7b2e1fd6
 01480560CCAC,MEDI_TURRETS,10,18,8,3,2,4,18,23,Salvaged Fleet Combat Unit,B,0,,1,0,5,7,,,d29ac8910d30c0eb
@@ -1809,6 +1811,7 @@ glyphs,preset,rooms,crates,footlockers,floors,stairs,hangars,briefcases,tall_loc
 019108602CA9,CARGO_TURRETS,10,23,11,1,0,6,26,45,Salvaged Fleet Mining Unit,B,0,,0,0,,,,,ade1f899f97a1736
 019201604CAB,CARGO_TURRETS,9,21,17,2,1,4,22,27,Salvaged Fleet Beacon,C,0,,1,1,6,31,31,,3cbac8803cedb6b2
 019203603CAE,CARGO_TURRETS,11,19,18,2,2,4,23,32,B-Class Reactor,B,0,,0,0,,,,,7a49520b780b1ada
+019300609CB2,CARGO_TURRETS,8,25,16,4,7,1,20,42,Salvaged Hyperdrive Upgrade,C,0,,1,0,0,2,,R_BARR:0/10|R_S_CARG:2/0|R_HANG:2/1|R_CARG:5/1|R_CARG:11/2|B_CARG:1/0|R_S_BARR:1/1|R_END:3/1,1008a265f5df880d
 019301604CAB,MEDI_TURRETS,10,8,18,4,3,2,14,25,Salvaged Fleet Exploration Unit,C,0,,3,0,6.7,7.13.20,,,d3ffb3d3a82d8a94
 019304609CA5,MEDI_TURRETS,9,12,17,3,4,3,16,23,Salvaged Fleet Trade Unit,B,0,,2,0,1.7,13.20,,,6db5be2450669883
 01930560CCAC,MEDI_TURRETS,10,12,9,4,3,3,17,46,Salvaged Hyperdrive Upgrade,C,0,,1,0,0,1,,,1b3949c48a37abaa
@@ -1866,6 +1869,7 @@ glyphs,preset,rooms,crates,footlockers,floors,stairs,hangars,briefcases,tall_loc
 01A10B605CA9,MEDI_TURRETS,12,8,4,3,4,2,15,20,Salvaged Fleet Mining Unit,A,0,,1,0,7,3,,,f3244fb9fba36ada
 01A202603CA9,MEDI_TURRETS,10,11,5,4,3,6,19,10,Salvaged Fleet Beacon,C,0,,0,0,,,,,84dd048d58481335
 01A204609CA5,CARGO_TURRETS,8,17,11,3,4,2,16,26,Salvaged Fleet Beacon,C,0,,2,0,2.4,2.11,,,518d8255c9d8261a
+01A30460DCB1,CARGO_TURRETS,10,50,24,3,2,2,40,29,Salvaged Fleet Trade Unit,C,0,,1,0,6,40,,R_HANG:0/0|R_CARG:13/5|B_CARG:1/0|R_CARG:12/4|B_CARG:2/0|R_BARR:1/3|R_CARG:20/5|B_CARG:0/0|R_S_BARR:1/1|R_END:0/6,760fcb4ceb8945a2
 01A30560CCA9,MEDI_TURRETS,9,11,15,2,1,4,24,19,Salvaged Fleet Trade Unit,C,0,,2,0,0.5,0.14,,,383632357aa580d7
 01A308602CA9,CARGO_TURRETS,11,35,13,3,2,2,42,42,Salvaged Hyperdrive Upgrade,A,0,,1,0,8,41,,,efaa2ed751d5e5ce
 01A309603CA8,MEDI_TURRETS,10,15,11,2,3,5,18,15,Salvaged Fleet Fuel Unit,A,0,,1,0,4,3,,,e4e8c3c8ece60a5b
